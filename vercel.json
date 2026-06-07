@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/web/:path*",
+      "destination": "https://portal.harmoniqsys.com/web/:path*"
+    }
+  ]
+}
